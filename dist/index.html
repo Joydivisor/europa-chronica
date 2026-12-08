@@ -112,6 +112,12 @@
       <div class="year-controls"><span id="year-prefix">ANNO DOMINI</span><div><button class="icon-button" id="prev-year" title="上一历史节点（←）" aria-label="上一历史节点"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-left"/></svg></button><input id="year-input" type="number" min="-500" max="2024" value="1200" aria-label="历史年份"><button class="icon-button" id="next-year" title="下一历史节点（→）" aria-label="下一历史节点"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-right"/></svg></button></div><span class="year-unit">公元纪年</span></div>
       <small id="snapshot-note" hidden></small>
     </section>
+    <aside class="star-reminder" id="star-reminder" aria-labelledby="star-reminder-title" hidden>
+      <button type="button" class="star-reminder-close" id="star-reminder-close" aria-label="关闭加星提醒" title="关闭加星提醒"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+      <h2 id="star-reminder-title">喜欢这个项目吗？</h2>
+      <p>点个 Star 支持一下！</p>
+      <a class="star-reminder-action" id="star-reminder-action" href="https://github.com/Joydivisor/europa-chronica" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-star"/></svg><span>在 GitHub 上加星</span></a>
+    </aside>
   </main>
   <dialog id="sources-dialog"><button class="dialog-close icon-button" aria-label="关闭资料馆"><svg><use href="#i-close"/></svg></button><div id="sources-content"></div></dialog>
   <div id="toast" role="status" aria-live="polite"></div>

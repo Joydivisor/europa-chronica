@@ -10,6 +10,12 @@ let mapWidth=1100;Object.defineProperty(w.HTMLElement.prototype,'clientWidth',{g
 w.HTMLDialogElement.prototype.show=w.HTMLDialogElement.prototype.showModal=function(){this.setAttribute('open','');};w.HTMLDialogElement.prototype.close=function(){this.removeAttribute('open');};
 w.fetch=async url=>{fetches.push(url);try{const data=fs.readFileSync(path.join(root,url),'utf8');return {ok:true,json:async()=>JSON.parse(data)};}catch(e){return {ok:false,status:404};}};
 const motions=[];w.HTMLElement.prototype.animate=function(frames,options){let resolve,reject;const finished=new Promise((a,b)=>{resolve=a;reject=b;});const animation={finished,cancel(){reject(new Error('cancelled'));},finish:resolve};motions.push({element:this,frames,options,animation});setTimeout(resolve,25);return animation;};
+const browserTimeout=w.setTimeout.bind(w);
+let starReminderTimer;
+w.setTimeout=(callback,delay,...args)=>{
+ if(callback.name==='showReminder')starReminderTimer={callback,delay};
+ else return browserTimeout(callback,delay,...args);
+};
 for(const file of ['assets/d3.min.js','data.js','content.js','assets/opencc-cn2t.js','locales/en-core.js','locales/en-content.js','i18n.js','music-data.js','music.js','app.js'])w.eval(fs.readFileSync(path.join(root,file),'utf8'));
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const $=s=>w.document.querySelector(s),$$=s=>[...w.document.querySelectorAll(s)];
@@ -48,6 +54,23 @@ async function test(){
  }
  Object.defineProperty(w.navigator,'clipboard',{value:{writeText:async()=>{throw new Error('Permission denied');}}});
  click('#project-menu-button');click('#share-button');await wait(50);assert(menu.hidden);assert($('#detail-dialog').open);assert.equal($('#share-url').value,w.location.href);assert($('#detail-content').textContent.includes('Share this moment'),'A denied clipboard must offer the localized copyable link');
- assert.equal(errors.length,0,errors.join('\n'));console.log('PASS: animated menus, interrupted close/reopen, reading-panel motion, camera-preserving language switch, speed-menu keyboard flow, GitHub link, accessible share dropdown, three-language deep-link sharing and clipboard fallback.');dom.window.close();
+ const reminder=$('#star-reminder'),reminderStar=$('#star-reminder-action');
+ assert.equal(reminderStar.href,star.href);
+ assert.equal(reminderStar.target,star.target);
+ assert(reminderStar.relList.contains('noopener')&&reminderStar.relList.contains('noreferrer'));
+ const timer=starReminderTimer;
+ assert(reminder.hidden && timer.delay>290000 && timer.delay<=300000);
+ const dueAt=Number(w.sessionStorage.getItem('europa-star-reminder'));
+ w.Date.now=()=>dueAt-1;timer.callback();assert(reminder.hidden);
+ w.Date.now=()=>dueAt+1;timer.callback();assert(!reminder.hidden);
+ assert.equal(w.sessionStorage.getItem('europa-star-reminder'),'shown');
+ assert.equal($('#star-reminder-title').textContent,'Enjoying Europa Chronica?');
+ click('[data-lang="zh-TW"]');
+ assert.equal($('#star-reminder-title').textContent,'喜歡這個項目嗎？');
+ $('#star-reminder-close').focus();click('#star-reminder-close');
+ assert(reminder.hidden);assert.equal(w.document.activeElement,star);
+ w.Date.now=()=>dueAt+300001;timer.callback();
+ assert(reminder.hidden && starReminderTimer===timer,'The reminder must not recur in the same tab');
+ assert.equal(errors.length,0,errors.join('\n'));console.log('PASS: animated menus, interrupted close/reopen, reading-panel motion, camera-preserving language switch, speed-menu keyboard flow, GitHub link, accessible share dropdown, three-language deep-link sharing, clipboard fallback and one-time Star reminder.');dom.window.close();
 }
 test().catch(e=>{console.error(e);dom.window.close();process.exitCode=1;});

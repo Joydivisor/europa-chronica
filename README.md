@@ -107,6 +107,10 @@ scripts/                         数据检查、交互测试与地理处理脚�
 
 Fork 部署时，在自己的仓库启用 Pages，并将首页、canonical 与 README 地址改为对应的 `https://用户名.github.io/仓库名/`。所有运行时资源采用相对路径，支持项目子目录。
 
+### GitHub 加星
+
+打开地图五分钟后会显示加星提醒，每个标签页最多提示一次。弹出后刷新页面也不会重复提示。点 Star 会收起提示并在新标签页打开仓库，访客可在 GitHub 加星。
+
 ## 灵感来源与致谢
 
 本项目的主要产品与交互灵感来自 **[江山时序（jiangshan-map）](https://github.com/DeanChensj/jiangshan-map)**，作者为 **[DeanChensj](https://github.com/DeanChensj)**。尤其参考了以地图为主体、底部时间轴与侧栏联动的阅读布局，以及拖动年代、点击地点读历史、沿人物足迹探索和切换图层的交互思路。感谢原作者对历史地图探索方式的实践与分享。

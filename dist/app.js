@@ -562,6 +562,59 @@
     setMenu($('#project-menu'),open,$('#project-menu-button'));
     if(open)$('#share-button').focus();
   }
+  function initStarReminder() {
+    const headerStar = $('#github-star');
+    const reminder = $('#star-reminder');
+    const reminderStar = $('#star-reminder-action');
+    const reminderKey = 'europa-star-reminder';
+    const delay = 5 * 60 * 1000;
+    let dueAt = performance.timeOrigin + delay;
+    let reminderStatus = '';
+    try {
+      const saved = sessionStorage.getItem(reminderKey);
+      if (saved === 'shown' || saved === 'dismissed') reminderStatus = saved;
+      else if (Number(saved) > 0 && Number(saved) <= dueAt) dueAt = Number(saved);
+      else sessionStorage.setItem(reminderKey, String(dueAt));
+    } catch {}
+
+    function remember(status) {
+      reminderStatus = status;
+      try { sessionStorage.setItem(reminderKey, status); } catch {}
+    }
+    function showReminder() {
+      if (reminderStatus || document.hidden || Date.now() < dueAt) return;
+      remember('shown');
+      reminder.hidden = false;
+    }
+    function dismiss() {
+      remember('dismissed');
+      if (reminder.contains(document.activeElement)) headerStar.focus();
+      reminder.hidden = true;
+    }
+
+    $('#star-reminder-close').addEventListener('click', dismiss);
+    headerStar.addEventListener('click', dismiss);
+    reminderStar.addEventListener('click', dismiss);
+    reminder.addEventListener('keydown', e => {
+      if (e.key !== 'Escape') return;
+      e.preventDefault();
+      e.stopPropagation();
+      dismiss();
+    });
+    if (!reminderStatus) {
+      setTimeout(showReminder, Math.max(0, Math.ceil(dueAt - Date.now())));
+      document.addEventListener('visibilitychange', showReminder);
+    }
+    window.addEventListener('pageshow', e => {
+      if (!e.persisted) return;
+      try {
+        const saved = sessionStorage.getItem(reminderKey);
+        if (saved === 'dismissed') dismiss();
+        else if (saved === 'shown') reminderStatus = saved;
+      } catch {}
+      showReminder();
+    });
+  }
   $('#project-menu-button').onclick=()=>toggleProjectMenu($('#project-menu-button').getAttribute('aria-expanded')!=='true');
   $('#github-star').onclick=()=>toggleProjectMenu(false);
   $('#share-button').onclick=()=>{toggleProjectMenu(false);$('#project-menu-button').focus();share();};
@@ -603,7 +656,7 @@
   // Small public API for integrations and reproducible checks, mirroring the source project's deep-link model.
   window.atlasAPI={setLanguage,search,openTopic,openEvent,locate({year,place}){if(year!==undefined)setYear(year);const c=D.cities.find(c=>[c.id,c.name,c.modern,c.latin].includes(place));if(c)openCity(c.id);return c||null;},openPerson:(id,stop=0)=>openPerson(String(id).split(','),stop),inspect(){return {language:L.locale,year:state.year,era:era(state.year).name,topic:state.topicId,view:state.view,persons:[...state.persons],stop:state.stop,place:state.cityId,event:state.eventId,eventLocation:state.eventLocation,layers:{...state.layers},opacity:state.opacity,mode:state.mode,polities:currentGroups.map(g=>({id:g.id,name:g.name})),quiz:state.quiz?{index:state.quiz.index,score:state.quiz.score,revealed:state.quiz.revealed,complete:state.quiz.complete}:null};},setYear:y=>setYear(y),ready:()=>mapReady&&!!geo};
   window.EUROPA_UTILS={clampYear,era,selectFeatures,parentNames,formatYear,seaLabelAudit};
-  L.localize();updateLanguageButtons();renderTimeline();activateView(state.view);window.EUROPA_MUSIC.init({setMenu});
+  L.localize();updateLanguageButtons();renderTimeline();activateView(state.view);window.EUROPA_MUSIC.init({setMenu});initStarReminder();
   const initialPersons=(params.get('person')||'').split(',').filter(id=>person(id));
   if(initialPersons.length)openPerson(initialPersons,params.get('stop'));
   else if(params.get('event')&&event(params.get('event')))openEvent(params.get('event'));

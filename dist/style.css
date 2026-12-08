@@ -295,3 +295,83 @@ html[lang=en] .project-menu button{font:11px Cinzel,serif}
   .github-star .star-label{display:none}
   .project-menu-button{width:24px}
 }
+
+.star-reminder {
+  position: relative;
+  z-index: 16;
+  grid-column: 1 / -1;
+  grid-row: 1;
+  justify-self: end;
+  align-self: end;
+  width: min(296px, calc(100% - 32px));
+  max-height: calc(100% - 28px);
+  margin: 14px 16px;
+  padding: 16px 44px 16px 16px;
+  overflow: auto;
+  border: 1px solid #d8ceb8;
+  border-radius: 15px;
+  background: #faf6eb;
+  box-shadow: 0 9px 28px #3e3b2426;
+  color: var(--ink);
+  font-family: var(--serif);
+}
+.star-reminder h2 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.star-reminder p {
+  margin: 5px 0 13px;
+  color: #61543d;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.star-reminder-close {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  color: #61543d;
+  border-radius: 50%;
+}
+.star-reminder-close svg {
+  width: 16px;
+  height: 16px;
+}
+.star-reminder-close:hover {
+  background: #eee6d5;
+}
+.star-reminder-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #203b4f;
+  color: #fff8e6;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.star-reminder-action:hover {
+  background: #2d4f66;
+}
+.star-reminder-action svg {
+  width: 15px;
+  height: 15px;
+  fill: #e5bb68;
+  stroke: #e5bb68;
+}
+@media (max-width: 850px) {
+  .star-reminder {
+    z-index: 6;
+    align-self: start;
+    max-height: calc(100% - 86px);
+    margin-top: 72px;
+  }
+}
