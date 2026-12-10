@@ -36,6 +36,7 @@
     '大西洋':'Atlantic Ocean','北海':'North Sea','地中海':'Mediterranean Sea','黑海':'Black Sea','波罗的海':'Baltic Sea','（空格）':' (Space)',
     '开启音效':'Enable sound','关闭音效':'Disable sound'
   };
+  english['地图特辑'] = 'Map feature';
   const phrases=Object.keys(english).sort((a,b)=>b.length-a.length);
   const nodeSources=new WeakMap(),attributeSources=new WeakMap(),cache=new Map();
   let locale='zh-CN';

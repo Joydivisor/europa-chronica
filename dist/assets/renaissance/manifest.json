@@ -1,0 +1,422 @@
+{
+  "ideal-city": {
+    "filename": "ideal-city.webp",
+    "width": 1800,
+    "height": 664,
+    "bytes": 92480,
+    "sha256": "2d310236abbddb75feed05371e27bfb9ce3a8f958c1337372bfe428c26ff1229",
+    "title": {
+      "zh": "理想城市",
+      "en": "The Ideal City"
+    },
+    "caption": {
+      "zh": "约1480—1484年。凯旋门和古典建筑围合一座想象中的广场。透视线向中央汇聚。沃尔特斯艺术博物馆将作品列为佛罗伦萨画家所作，依据朱利亚诺·达·桑加洛的设计。",
+      "en": "About 1480–1484. A triumphal arch and classical buildings enclose an imaginary square. Lines of perspective converge at the center. The Walters catalogues the panel as the work of a Florentine artist, after a design by Giuliano da Sangallo."
+    },
+    "alt": {
+      "zh": "对称的石砌广场，中央是凯旋门，两侧是圆形和八角形建筑。",
+      "en": "A symmetrical stone square with a triumphal arch, a round building on the left and an octagonal building on the right."
+    },
+    "author": "Florentine artist, after a design by Giuliano da Sangallo",
+    "date": "ca. 1480–1484",
+    "holdingInstitution": "The Walters Art Museum",
+    "objectID": "37.677",
+    "locationID": "florence",
+    "locationRole": "catalogued place of origin",
+    "sourceURL": "https://art.thewalters.org/object/37.677/",
+    "rightsURL": "https://art.thewalters.org/object/37.677/",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImageURL": "https://art.thewalters.org/images/art/PS4_37.677_Fnt_PF_DD_AT26_64470.jpg",
+    "sourceType": "Walters Art Museum",
+    "sourceID": "37.677",
+    "chapter": "overview",
+    "placement": "hero",
+    "credit": "Acquired by Henry Walters with the Massarenti Collection, 1902"
+  },
+  "petrarch-virgil": {
+    "filename": "petrarch-virgil.webp",
+    "width": 900,
+    "height": 1273,
+    "bytes": 266120,
+    "sha256": "fc9be1a6fdb5f39bda4c0c8cbc79dce8294364f2340f6759a6d2eb2daf0cd51c",
+    "title": {
+      "zh": "彼特拉克的《维吉尔》卷首画",
+      "en": "Frontispiece to Petrarch’s Virgil"
+    },
+    "caption": {
+      "zh": "西蒙内·马尔蒂尼，约1340年。这幅画为彼特拉克所有的一部维吉尔诗集抄本所绘，描画了诗人和评注者。它记录的是古典文本在中世纪手稿中的再呈现。",
+      "en": "Simone Martini, about 1340. This frontispiece was painted for a manuscript of Virgil owned by Petrarch. It depicts the poet and his commentator, reimagining the classical text in a medieval manuscript."
+    },
+    "alt": {
+      "zh": "彩绘羊皮纸页，树下的人手执笔与书卷，周围有牧人、羊群和其他人物。",
+      "en": "An illuminated parchment leaf with a seated figure holding a pen and book under a tree, surrounded by other figures and sheep."
+    },
+    "author": "Simone Martini",
+    "date": "ca. 1340",
+    "holdingInstitution": "Veneranda Biblioteca Ambrosiana",
+    "objectID": "A 79 inf., fol. 1v",
+    "locationID": "milan",
+    "locationRole": "holding institution",
+    "sourceURL": "https://www.ambrosiana.it/opere/il-virgilio-ambrosiano-di-francesco-petrarca/",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Simone_Martini_-_Frontispice_du_Virgile.jpg",
+    "license": "Public domain (PD-Art)",
+    "licenseURL": "https://commons.wikimedia.org/wiki/Commons:When_to_use_the_PD-Art_tag",
+    "originalImageURL": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Simone_Martini_-_Frontispice_du_Virgile.jpg",
+    "sourceType": "Wikimedia Commons",
+    "sourceID": "10249356",
+    "chapter": "old-books",
+    "placement": "illustration",
+    "credit": "Image via Wikimedia Commons, from Casu, Franchi and Franci, Les Grands Maîtres de la peinture européenne (2003)."
+  },
+  "cosimo-the-elder": {
+    "filename": "cosimo-the-elder.webp",
+    "width": 1000,
+    "height": 1348,
+    "bytes": 77924,
+    "sha256": "94ad0bd5e4d94c27a3fc6a277b900a9175a0fea1893b02d39b4001a865b2aca8",
+    "title": {
+      "zh": "科西莫长者肖像",
+      "en": "Portrait of Cosimo the Elder"
+    },
+    "caption": {
+      "zh": "蓬托尔莫于1519—1520年绘制。肖像画成时，科西莫已去世半个多世纪。月桂枝和题铭反映后辈如何塑造家族记忆。",
+      "en": "Pontormo painted this portrait in 1519–1520, more than half a century after Cosimo’s death. The laurel and inscriptions show how a later generation represented the family’s past."
+    },
+    "alt": {
+      "zh": "一位身穿红衣、戴红帽的人侧身坐着，旁边伸出一枝月桂。",
+      "en": "A seated figure in profile wears a red robe and hat, with a laurel branch alongside."
+    },
+    "author": "Jacopo Pontormo",
+    "date": "1519–1520",
+    "holdingInstitution": "Uffizi Galleries",
+    "objectID": "Inv. 1890 no. 3574",
+    "locationID": "florence",
+    "locationRole": "portrait subject’s seat of political influence and present collection",
+    "sourceURL": "https://www.uffizi.it/en/artworks/portrait-of-cosimo-the-elder",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Pontormo_-_Ritratto_di_Cosimo_il_Vecchio_-_Google_Art_Project.jpg",
+    "license": "Public domain (PD-Art)",
+    "licenseURL": "https://commons.wikimedia.org/wiki/Commons:When_to_use_the_PD-Art_tag",
+    "originalImageURL": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Pontormo_-_Ritratto_di_Cosimo_il_Vecchio_-_Google_Art_Project.jpg",
+    "sourceType": "Wikimedia Commons",
+    "sourceID": "13518434",
+    "chapter": "money-power",
+    "placement": "illustration",
+    "credit": "Uffizi Galleries via Google Arts & Culture and Wikimedia Commons."
+  },
+  "last-supper": {
+    "filename": "last-supper.webp",
+    "width": 1280,
+    "height": 696,
+    "bytes": 119680,
+    "sha256": "7c40be1e4816b2078b9df7c7c2144a12cd9e502ceee9bd3fe1c92179bfb69f88",
+    "title": {
+      "zh": "最后的晚餐",
+      "en": "The Last Supper"
+    },
+    "caption": {
+      "zh": "列奥纳多·达·芬奇，约1495—1498年，米兰圣玛利亚感恩修道院食堂。墙面的画中空间延伸了观众所在的食堂，桌前各人的手势和神情引导视线。",
+      "en": "Leonardo da Vinci, about 1495–1498, refectory of Santa Maria delle Grazie, Milan. The painted architecture extends the viewer’s dining hall, while the gestures and faces direct attention along the table."
+    },
+    "alt": {
+      "zh": "墙面绘画中，耶稣和十二位门徒在一张铺着白布的长桌后方，室内线条向中央收拢。",
+      "en": "Jesus and the twelve disciples sit behind a long white-covered table in a mural with architectural lines converging toward the center."
+    },
+    "author": "Leonardo da Vinci",
+    "date": "ca. 1495–1498",
+    "holdingInstitution": "Museo del Cenacolo Vinciano, in situ",
+    "objectID": "Refectory mural",
+    "locationID": "milan",
+    "locationRole": "original site and present location",
+    "sourceURL": "https://cenacolovinciano.org/en/museum/the-works/the-last-supper-leonardo-da-vinci-1452-1519/",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_The_Last_Supper_high_res.jpg",
+    "license": "Public domain (PD-Art)",
+    "licenseURL": "https://commons.wikimedia.org/wiki/Commons:When_to_use_the_PD-Art_tag",
+    "originalImageURL": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Leonardo_da_Vinci_-_The_Last_Supper_high_res.jpg",
+    "sourceType": "Wikimedia Commons",
+    "sourceID": "11766725",
+    "chapter": "art",
+    "placement": "illustration",
+    "credit": "Image via Wikimedia Commons, The Last Supper high res."
+  },
+  "primavera": {
+    "filename": "primavera.webp",
+    "width": 1080,
+    "height": 717,
+    "bytes": 210270,
+    "sha256": "58a81a09b4b2d085ac02685c9d3726467b4c89d81b55d65fc2682a5fe2f30886",
+    "title": {
+      "zh": "春",
+      "en": "Spring (Primavera)"
+    },
+    "caption": {
+      "zh": "桑德罗·波提切利，约1480年，木板绘画。15世纪末，作品已陈设于美第奇旁支的佛罗伦萨住宅。组合的整体寓意仍有多种解释。",
+      "en": "Sandro Botticelli, about 1480, painted on panel. By the late fifteenth century it hung in a Florence residence of a cadet branch of the Medici. Scholars continue to debate the composition’s overall meaning."
+    },
+    "alt": {
+      "zh": "暗色树林里，身穿轻纱的女子牵手起舞，神话人物散立在开花的草地上。",
+      "en": "Mythological figures stand on a flowered lawn before a dark grove. At left, women in translucent clothing dance with joined hands."
+    },
+    "author": "Sandro Botticelli",
+    "date": "ca. 1480",
+    "holdingInstitution": "Uffizi Galleries",
+    "objectID": "Inv. 1890 no. 8360",
+    "locationID": "florence",
+    "locationRole": "documented early display and present collection",
+    "sourceURL": "https://www.uffizi.it/en/artworks/botticelli-spring",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg",
+    "license": "Public domain (PD-Art)",
+    "licenseURL": "https://commons.wikimedia.org/wiki/Commons:When_to_use_the_PD-Art_tag",
+    "originalImageURL": "https://upload.wikimedia.org/wikipedia/commons/2/25/Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg",
+    "sourceType": "Wikimedia Commons",
+    "sourceID": "13521644",
+    "chapter": "art",
+    "placement": "evidence pair",
+    "credit": "Uffizi Galleries via Google Arts & Culture and Wikimedia Commons."
+  },
+  "birth-of-venus": {
+    "filename": "birth-of-venus.webp",
+    "width": 1080,
+    "height": 678,
+    "bytes": 129240,
+    "sha256": "af2f47a9d915f6da2ab64466c41bc90e7ae50ebaf540123d4002631d4847b629",
+    "title": {
+      "zh": "维纳斯的诞生",
+      "en": "Birth of Venus"
+    },
+    "caption": {
+      "zh": "桑德罗·波提切利，约1485年，布面蛋彩。瓦萨里于1550年记载这幅画位于美第奇家族的卡斯泰洛别墅。这条记载能说明当时的收藏地点，最初委托人仍待证实。",
+      "en": "Sandro Botticelli, about 1485, tempera on canvas. Vasari described the picture at the Medici Villa di Castello in 1550. His account identifies its location then, while the original commissioner remains uncertain."
+    },
+    "alt": {
+      "zh": "维纳斯站在贝壳上抵达岸边，左边两个人物鼓风，右边一位女子递出花纹披风。",
+      "en": "Venus stands on a shell as she reaches the shore, with airborne figures blowing wind at left and a woman offering a patterned cloak at right."
+    },
+    "author": "Sandro Botticelli",
+    "date": "ca. 1485",
+    "holdingInstitution": "Uffizi Galleries",
+    "objectID": "Inv. 1890 no. 878",
+    "locationID": "florence",
+    "locationRole": "sixteenth-century documented collection and present museum",
+    "sourceURL": "https://www.uffizi.it/en/artworks/birth-of-venus",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project.jpg",
+    "license": "Public domain (PD-Art)",
+    "licenseURL": "https://commons.wikimedia.org/wiki/Commons:When_to_use_the_PD-Art_tag",
+    "originalImageURL": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project.jpg",
+    "sourceType": "Wikimedia Commons",
+    "sourceID": "22505719",
+    "chapter": "art",
+    "placement": "evidence pair",
+    "credit": "Uffizi Galleries via Google Arts & Culture and Wikimedia Commons."
+  },
+  "four-horsemen": {
+    "filename": "four-horsemen.webp",
+    "width": 850,
+    "height": 1179,
+    "bytes": 344234,
+    "sha256": "ea841e49ea160eabab468e8580a4493f00467ee4550041347c383f2b0ecf34b5",
+    "title": {
+      "zh": "启示录四骑士",
+      "en": "The Four Horsemen, from The Apocalypse"
+    },
+    "caption": {
+      "zh": "阿尔布雷希特·丢勒，约1498年，木刻。斜向并进的骑士和密集的线条带出运动感。这张馆藏印本没有文字。",
+      "en": "Albrecht Dürer, about 1498, woodcut. The diagonal sweep of the riders and the densely cut lines create a sense of movement. This museum impression was printed without text."
+    },
+    "alt": {
+      "zh": "黑白木刻，四名骑士并排冲过，马蹄下有跌倒的人，云层在后方翻涌。",
+      "en": "A black-and-white woodcut of four riders surging across the sheet, with figures beneath the horses and clouds behind them."
+    },
+    "author": "Albrecht Dürer",
+    "date": "ca. 1498",
+    "holdingInstitution": "The Cleveland Museum of Art",
+    "objectID": "1932.313",
+    "locationID": "nuremberg",
+    "locationRole": "artist’s base and publication city of the original Apocalypse series",
+    "sourceURL": "https://clevelandart.org/art/1932.313",
+    "rightsURL": "https://clevelandart.org/art/1932.313",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImageURL": "https://openaccess-cdn.clevelandart.org/1932.313/1932.313_print.jpg",
+    "sourceType": "Cleveland Museum of Art",
+    "sourceID": "1932.313",
+    "chapter": "workshop",
+    "placement": "evidence pair",
+    "credit": "Gift of The Print Club of Cleveland"
+  },
+  "adam-and-eve": {
+    "filename": "adam-and-eve.webp",
+    "width": 850,
+    "height": 1099,
+    "bytes": 293198,
+    "sha256": "fae4066adf2031a389e5e47055bd69770b0be4f44b70aa56ca26f39e34ec08c1",
+    "title": {
+      "zh": "亚当与夏娃",
+      "en": "Adam and Eve"
+    },
+    "caption": {
+      "zh": "阿尔布雷希特·丢勒，1504年，铜版雕刻印刷。细密的刻线塑造身体明暗，也让树林、动物和皮肤呈现不同的质感。",
+      "en": "Albrecht Dürer, 1504, engraving. Fine incised lines model the figures in light and shade, giving skin, animals and woodland their differing textures."
+    },
+    "alt": {
+      "zh": "黑白铜版画，亚当和夏娃站在树林里，中间的树上盘着蛇，下方有数只动物。",
+      "en": "A black-and-white engraving showing Adam and Eve in woodland, with a serpent winding around the central tree and animals below."
+    },
+    "author": "Albrecht Dürer",
+    "date": "1504",
+    "holdingInstitution": "The Cleveland Museum of Art",
+    "objectID": "1944.473",
+    "locationID": "nuremberg",
+    "locationRole": "artist’s base",
+    "sourceURL": "https://clevelandart.org/art/1944.473",
+    "rightsURL": "https://clevelandart.org/art/1944.473",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImageURL": "https://openaccess-cdn.clevelandart.org/1944.473/1944.473_print.jpg",
+    "sourceType": "Cleveland Museum of Art",
+    "sourceID": "1944.473",
+    "chapter": "workshop",
+    "placement": "evidence pair",
+    "credit": "Dudley P. Allen Fund"
+  },
+  "erasmus-portrait": {
+    "filename": "erasmus-portrait.webp",
+    "width": 780,
+    "height": 1373,
+    "bytes": 291854,
+    "sha256": "c7ebe0f2d27d5e493f8a618b5f368727e1c40eb4ffa266d33e4b9df73001dda3",
+    "title": {
+      "zh": "鹿特丹的伊拉斯谟",
+      "en": "Erasmus of Rotterdam"
+    },
+    "caption": {
+      "zh": "小汉斯·霍尔拜因，约1520—1525年，木刻。这是一幅稍晚的伊拉斯谟肖像，可与他的印刷著作放在同一出版文化中观看。",
+      "en": "Hans Holbein the Younger, about 1520–1525, woodcut. This portrait of Erasmus dates from the years after his 1516 Greek New Testament and belongs to the print culture in which his writings circulated."
+    },
+    "alt": {
+      "zh": "木刻中的伊拉斯谟披着长袍，站在由雕饰环绕的拱门下，脚边有一块题铭。",
+      "en": "A woodcut shows Erasmus in a long robe inside an ornamental arch, with an inscription below."
+    },
+    "author": "Hans Holbein the Younger",
+    "date": "ca. 1520–1525",
+    "holdingInstitution": "The Cleveland Museum of Art",
+    "objectID": "1932.314",
+    "locationID": null,
+    "locationRole": "portrait; production city not asserted",
+    "sourceURL": "https://clevelandart.org/art/1932.314",
+    "rightsURL": "https://clevelandart.org/art/1932.314",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImageURL": "https://openaccess-cdn.clevelandart.org/1932.314/1932.314_print.jpg",
+    "sourceType": "Cleveland Museum of Art",
+    "sourceID": "1932.314",
+    "chapter": "faith",
+    "placement": "illustration",
+    "credit": "Gift of The Print Club of Cleveland"
+  },
+  "portinari-altarpiece": {
+    "filename": "portinari-altarpiece.webp",
+    "width": 1280,
+    "height": 538,
+    "bytes": 120482,
+    "sha256": "61b1c8d705dd49ff4d989f582004dab145327369d208d82dfe17de03cc5da22c",
+    "title": {
+      "zh": "波尔蒂纳里三联祭坛画",
+      "en": "The Portinari Triptych"
+    },
+    "caption": {
+      "zh": "胡戈·凡·德尔·古斯，约1473—1478年，按乌菲齐数字展览断代。布鲁日的佛罗伦萨银行家托马索·波尔蒂纳里委托此画，1483年运抵佛罗伦萨，安置于圣埃吉迪奥教堂。图中三联画打开，委托者一家分列两翼。",
+      "en": "Hugo van der Goes, about 1473–1478 in the Uffizi’s digital exhibition. The Florentine banker Tommaso Portinari commissioned the work while based in Bruges. It arrived in Florence in 1483 for the church of Sant’Egidio. The open panels show the donors on either side."
+    },
+    "alt": {
+      "zh": "展开的三联祭坛画。中间描绘牧羊人和天使围绕圣婴，两侧是跪着的委托人一家及站立的圣人。",
+      "en": "An open triptych with shepherds and angels around the infant Christ in the center, and kneeling donors with standing saints on the wings."
+    },
+    "author": "Hugo van der Goes",
+    "date": "ca. 1473–1478",
+    "holdingInstitution": "Uffizi Galleries",
+    "objectID": "Portinari Triptych, Wikidata Q18686031",
+    "locationID": "florence",
+    "locationRole": "original installation and present collection; commissioner based in Bruges",
+    "sourceURL": "https://www.uffizi.it/en/online-exhibitions/portinari-triptych",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Hugo_van_der_goes_portinari_triptych_framed.jpg",
+    "license": "Public domain (PD-Art)",
+    "licenseURL": "https://commons.wikimedia.org/wiki/Commons:When_to_use_the_PD-Art_tag",
+    "originalImageURL": "https://upload.wikimedia.org/wikipedia/commons/7/72/Hugo_van_der_goes_portinari_triptych_framed.jpg",
+    "sourceType": "Wikimedia Commons",
+    "sourceID": "6080721",
+    "chapter": "across-alps",
+    "placement": "evidence",
+    "credit": "Web Gallery of Art via Wikimedia Commons."
+  },
+  "aldine-poliphilo": {
+    "filename": "aldine-poliphilo.webp",
+    "width": 1200,
+    "height": 848,
+    "bytes": 215264,
+    "sha256": "4076d73bb24d716395dba803795e5eb7198d6172623a93120bc41e6e9bc3609e",
+    "title": {
+      "zh": "波利菲洛之梦",
+      "en": "Hypnerotomachia Poliphili"
+    },
+    "caption": {
+      "zh": "1499年12月在威尼斯由阿尔杜斯·马努提乌斯出版。书页把罗马字形、排版与木刻组织在一起。此处展示的是这部书的一个对页。",
+      "en": "Published in Venice by Aldus Manutius in December 1499. Roman type, page layout and woodcut are composed together. This image shows one opening from the book."
+    },
+    "alt": {
+      "zh": "一本打开的古书，两页都有拉丁字母印刷的文字，右页下部印有木刻插图。",
+      "en": "An open early printed book with text on both pages and a woodcut illustration in the lower part of the right page."
+    },
+    "author": "Aldus Manutius (publisher)",
+    "date": "December 1499",
+    "holdingInstitution": "The Metropolitan Museum of Art",
+    "objectID": "23.73.1, signatures d8 verso and e1 recto",
+    "locationID": "venice",
+    "locationRole": "place of publication",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/365313",
+    "rightsURL": "https://www.metmuseum.org/art/collection/search/365313",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalImageURL": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/365313/726889/main-image",
+    "sourceType": "The Metropolitan Museum of Art",
+    "sourceID": "23.73.1",
+    "chapter": "across-alps",
+    "placement": "illustration",
+    "credit": "Gift of J. Pierpont Morgan, 1923"
+  },
+  "chess-game": {
+    "filename": "chess-game.webp",
+    "width": 1080,
+    "height": 819,
+    "bytes": 173068,
+    "sha256": "5fd2c53bc135fa6d18ef4a9d7f784aa02cb94f34a60ecec6a9a6dfbc7d19f9cc",
+    "title": {
+      "zh": "下棋",
+      "en": "The Chess Game"
+    },
+    "caption": {
+      "zh": "索福尼斯巴·安圭索拉，1555年。她画下三位姐妹和一位家中女仆。棋盘边缘的拉丁铭文记录了作者、人物关系和年份。",
+      "en": "Sofonisba Anguissola, 1555. The artist portrays three of her sisters and a woman from the household. The Latin inscription on the edge of the board identifies the artist, the family relationship and the year."
+    },
+    "alt": {
+      "zh": "三位衣着讲究的年轻女性围着棋盘，右侧一位年长女子俯身观看。",
+      "en": "Three young women in elaborate clothing gather around a chessboard, with an older woman watching at the right."
+    },
+    "author": "Sofonisba Anguissola",
+    "date": "1555",
+    "holdingInstitution": "Raczyński Foundation at the National Museum in Poznań",
+    "objectID": "FR 434",
+    "locationID": "cremona",
+    "locationRole": "artist’s family home and early documented display",
+    "sourceURL": "https://mnp.art.pl/sofonisba-anguissola-gra-w-szachy-1555",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Sofonisba_Anguissola_-_Portrait_of_the_Artist%27s_Sisters_Playing_Chess_-_WGA00697.jpg",
+    "license": "Public domain (PD-Art)",
+    "licenseURL": "https://commons.wikimedia.org/wiki/Commons:When_to_use_the_PD-Art_tag",
+    "originalImageURL": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Sofonisba_Anguissola_-_Portrait_of_the_Artist%27s_Sisters_Playing_Chess_-_WGA00697.jpg",
+    "sourceType": "Wikimedia Commons",
+    "sourceID": "15451261",
+    "chapter": "opportunity",
+    "placement": "evidence",
+    "credit": "Web Gallery of Art via Wikimedia Commons."
+  }
+}

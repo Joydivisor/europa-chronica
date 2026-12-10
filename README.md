@@ -15,6 +15,7 @@
 ## 可以怎样探索
 
 - **沿时间读历史**：连续拖动时间轴、输入年份、播放年代演进，或放大某个时代。公元前纪年自动跳过零年。
+- **文艺复兴特辑**：七章连通古典文本、美第奇家族、艺术、工坊、信仰、跨城流动与社会生活。在地图定位 26 个阅读节点，细读作品及文献，查看资料和参考分析。[进入特辑](https://joydivisor.github.io/europa-chronica/?feature=renaissance) · [研究稿与来源表](docs/renaissance-special.md)
 - **顺着专题深入**：15 条导读串起古典世界、中世纪、宗教改革、革命、工业社会、两次大战与欧洲一体化；专题时间轴逐条播放同一年内的不同事件。
 - **展开自己的地图**：独立开关地形阴影、河流、湖泊、历史疆域、边线、城市、地名、人物行迹与现代边界。
 - **走进城市与政权**：点击地图或图例，站内阅读城市沿革、政权制度、重大事件和对应书目。
@@ -62,6 +63,8 @@ python3 -m http.server 8000 --directory dist
 npm ci
 npm test
 ```
+
+[English Renaissance feature](https://joydivisor.github.io/europa-chronica/?feature=renaissance&lang=en) · [繁體中文特輯](https://joydivisor.github.io/europa-chronica/?feature=renaissance&lang=zh-TW)
 
 ## 项目结构
 

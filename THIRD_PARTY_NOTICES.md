@@ -19,6 +19,8 @@
 
 三首音乐均为完整录音，使用 FFmpeg/libmp3lame 转码为 MP3 VBR 并移除文件元数据；未裁剪、改速或变调。演奏者、来源及许可显示在「欧陆乐馆」，详细核对记录与原件／输出 SHA-256 见 [音乐说明](dist/assets/music/README.md) 和 [音频清单](dist/assets/music/manifest.json)。音乐沿用各自许可，不改标为 GPL。《Angevin》是现代创作的文艺复兴风格配乐。
 
+文艺复兴特辑的作品图像沿用各自的开放使用条款。馆藏编号、来源、权利记录与本地文件校验值见[图像清单](dist/assets/renaissance/README.md)。专题补充用字取自同版 Noto Serif SC，沿用 [SIL OFL 1.1](dist/assets/NOTO-LICENSE.txt)。
+
 历史条目以原创摘要呈现，逐条书目与来源链接保存在内容文件中。站点没有打包来源网页正文。
 
 交互灵感来自 [DeanChensj / jiangshan-map](https://github.com/DeanChensj/jiangshan-map)。欧陆纪年的程序与视觉界面独立实现。

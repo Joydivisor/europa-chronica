@@ -24,6 +24,9 @@
   <script src="i18n.js" defer></script>
   <script src="music-data.js" defer></script>
   <script src="music.js" defer></script>
+  <link rel="stylesheet" href="renaissance.css">
+  <script src="renaissance-data.js" defer></script>
+  <script src="renaissance.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -69,6 +72,10 @@
   <main class="atlas-shell">
     <section class="map-stage" aria-label="可拖动和缩放的欧洲历史地图">
       <div class="search-box"><svg><use href="#i-search"/></svg><input id="search" type="search" autocomplete="off" placeholder="搜索人物、地点、史事…" aria-label="搜索人物、地点、史事和专题" role="combobox" aria-autocomplete="list" aria-haspopup="dialog" aria-expanded="false" aria-controls="search-results"><div id="search-results" class="search-results" role="dialog" aria-label="搜索与推荐" hidden></div></div>
+      <button type="button" id="renaissance-launch" class="renaissance-launch" data-renaissance-open data-no-i18n
+        aria-controls="renaissance-reader" aria-expanded="false">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-book"/></svg><span>文艺复兴特辑</span>
+      </button>
       <div class="layers-menu" id="layers-menu" hidden>
         <div class="layer-menu-heading"><strong>地图图层</strong><button class="icon-button" id="close-layers" aria-label="关闭图层菜单"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></div>
         <div class="map-mode-switch" role="group" aria-label="地图模式"><button data-map-mode="political" class="active" aria-pressed="true">政权图</button><button data-map-mode="terrain" aria-pressed="false">地形图</button></div>
@@ -91,6 +98,7 @@
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-top"><nav class="main-nav" aria-label="阅读内容"><span class="nav-indicator" aria-hidden="true"></span><button class="nav-link active" data-nav="map">时代概览</button><button class="nav-link" data-nav="events">编年史</button><button class="nav-link" data-nav="places">地点</button><button class="nav-link" data-nav="people">人物</button></nav><button class="sidebar-close icon-button" id="close-sidebar" aria-label="收起阅读面板"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></div>
       <div class="side-scroll" id="side-content"></div>
+      <div class="renaissance-reader" id="renaissance-reader" data-no-i18n hidden></div>
       <dialog id="detail-dialog"><button class="dialog-close back-button" aria-label="返回时代概览">← 返回</button><div id="detail-content"></div></dialog>
       <button class="challenge-callout" id="quiz-button"><svg><use href="#i-compass"/></svg><span>舆图寻址</span><small>五道题，走遍欧陆</small><span>›</span></button>
     </aside>
@@ -120,6 +128,11 @@
     </aside>
   </main>
   <dialog id="sources-dialog"><button class="dialog-close icon-button" aria-label="关闭资料馆"><svg><use href="#i-close"/></svg></button><div id="sources-content"></div></dialog>
+  <dialog id="renaissance-art-dialog" aria-labelledby="renaissance-art-title" data-no-i18n>
+    <button type="button" class="dialog-close icon-button" aria-label="关闭图像"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+    <h2 id="renaissance-art-title"></h2>
+    <div id="renaissance-art-content"></div>
+  </dialog>
   <div id="toast" role="status" aria-live="polite"></div>
   <noscript><div class="noscript">请启用 JavaScript 以使用交互地图。</div></noscript>
 </body>

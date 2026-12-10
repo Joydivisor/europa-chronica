@@ -16,7 +16,7 @@ w.setTimeout=(callback,delay,...args)=>{
  if(callback.name==='showReminder')starReminderTimer={callback,delay};
  else return browserTimeout(callback,delay,...args);
 };
-for(const file of ['assets/d3.min.js','data.js','content.js','assets/opencc-cn2t.js','locales/en-core.js','locales/en-content.js','i18n.js','music-data.js','music.js','app.js'])w.eval(fs.readFileSync(path.join(root,file),'utf8'));
+for(const file of ['assets/d3.min.js','data.js','content.js','assets/opencc-cn2t.js','locales/en-core.js','locales/en-content.js','i18n.js','music-data.js','music.js','renaissance-data.js','renaissance.js','app.js'])w.eval(fs.readFileSync(path.join(root,file),'utf8'));
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const $=s=>w.document.querySelector(s),$$=s=>[...w.document.querySelectorAll(s)];
 function click(s){const el=$(s);assert(el,`Missing ${s}`);el.click();}

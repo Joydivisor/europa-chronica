@@ -1,0 +1,396 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+@font-face {
+  font-family: Europa Serif;
+  src: url('assets/renaissance/noto-serif-sc-extra.woff') format('woff');
+  font-weight: 200 900;
+  font-display: swap;
+  unicode-range: U+4E1F, U+4E22, U+4E48, U+4EC6, U+4F84, U+4FEF, U+4FF1, U+50A2, U+50D5, U+517D, U+51F9, U+5200, U+53E5, U+5403, U+5417, U+552E, U+55CE, U+5782, U+58F3, U+5922, U+59FF, U+5A74, U+5B30, U+5B59, U+5B6B, U+5BC4, U+5BD3, U+5E3D, U+5ED3, U+5F25, U+5F4C, U+5F77, U+5F7F, U+600E, U+6028, U+6236, U+6237, U+6247, U+62AB, U+62AC, U+62B1, U+62E2, U+6350, U+63D2, U+6479, U+6495, U+650F, U+658B, U+659C, U+679D, U+682A, U+6842, U+68A6, U+68CB, U+68CD, U+6905, U+69FD, U+6BBC, U+6BD7, U+6D6E, U+6DA1, U+6E26, U+7070, U+7378, U+73A9, U+73AB, U+743C, U+7470, U+74CA, U+76D8, U+76E1, U+76E4, U+775B, U+7A0D, U+7A23, U+7A4C, U+7ADF, U+7C3F, U+7CD9, U+7D0B, U+7D17, U+7DBB, U+7E1B, U+7EB1, U+7EB9, U+7EFD, U+7F1A, U+7F8A, U+7F94, U+808B, U+80A4, U+811A, U+8138, U+8173, U+819A, U+81C9, U+82D1, U+86C7, U+86CB, U+886C, U+888D, U+896F, U+8B74, U+8C34, U+8CDE, U+8D4F, U+8DCC, U+8DDF, U+8E0C, U+8E44, U+8E87, U+8E8A, U+8EFC, U+8F29, U+8F76, U+8F88, U+8FC8, U+9012, U+903E, U+905E, U+9081, U+9285, U+9438, U+94CE, U+94DC, U+98EF, U+996D, U+99C1, U+9A73, U+9B42, U+9E7F, U+9EBC, U+9F4B, U+9F95, U+9F9B;
+}
+.renaissance-reader,
+.renaissance-launch,
+.renaissance-entry,
+#renaissance-art-dialog {
+  --chapter-paper: #f7f3e9;
+  --chapter-ink: #263a3d;
+  --chapter-muted: #5b6155;
+  --chapter-accent: #753d32;
+  --chapter-rule: #dcd0bc;
+}
+.renaissance-launch {
+  position: absolute;
+  z-index: 6;
+  top: 70px;
+  left: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 38px;
+  padding: .35rem .85rem;
+  border: 1px solid #d3c5aa;
+  border-radius: 999px;
+  background: #faf6eaf5;
+  color: var(--chapter-accent);
+  box-shadow: 0 3px 14px #273b4626;
+  font: 600 .875rem/1.25 var(--serif);
+}
+.renaissance-launch:hover,
+.renaissance-entry:hover {
+  border-color: #af9874;
+  background: #f2e9d7;
+}
+.renaissance-launch svg,
+.renaissance-entry svg,
+.renaissance-toolbar svg,
+.renaissance-locate svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+.renaissance-entry {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  width: 100%;
+  padding: .75rem 1rem;
+  margin: .65rem 0;
+  border: 1px solid var(--chapter-rule);
+  border-radius: 1rem;
+  background: #f6ebd7;
+  color: var(--chapter-accent);
+  text-align: left;
+}
+.renaissance-entry span { display: grid; gap: .2rem; }
+.renaissance-entry strong { font: 600 .95rem/1.4 var(--serif); }
+.renaissance-entry small { color: var(--chapter-muted); font-size: .8125rem; }
+
+.feature-reading .sidebar > :is(.sidebar-top, .side-scroll, .challenge-callout) { display: none; }
+.renaissance-reader {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  width: 100%;
+  color: var(--chapter-ink);
+  background: var(--chapter-paper);
+}
+.renaissance-toolbar {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  min-height: 54px;
+  padding: .35rem clamp(.9rem, 2.7vw, 1.6rem);
+  border-bottom: 1px solid var(--chapter-rule);
+  color: var(--chapter-accent);
+  font: 600 .875rem/1.4 var(--serif);
+}
+.renaissance-toolbar-actions { display: flex; align-items: center; gap: .4rem; }
+.renaissance-toolbar button {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 40px;
+  padding: .3rem .65rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+}
+.renaissance-toolbar button:hover {
+  border-color: var(--chapter-rule);
+  background: #eee6d5;
+}
+.renaissance-toolbar .renaissance-exit {
+  justify-content: center;
+  width: 40px;
+  padding: 0;
+}
+.renaissance-toolbar .renaissance-map-switch { display: none; }
+.renaissance-scroll {
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #baac95 transparent;
+  scroll-padding: 1rem;
+}
+.renaissance-cover,
+.renaissance-lesson {
+  font: 400 1rem/1.86 var(--serif);
+  overflow-wrap: anywhere;
+}
+.renaissance-cover > .renaissance-art {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+.renaissance-cover > .renaissance-art img {
+  aspect-ratio: 2.32;
+  object-fit: cover;
+}
+.renaissance-cover > .renaissance-art figcaption {
+  padding-inline: clamp(1rem, 3vw, 2rem);
+}
+.renaissance-cover-copy,
+.renaissance-contents,
+.renaissance-lesson { padding-inline: clamp(1rem, 3.25vw, 2.3rem); }
+.renaissance-cover-copy { padding-top: 1.25rem; }
+.renaissance-cover h1,
+.renaissance-lesson h1 {
+  margin: .3rem 0 .75rem;
+  font-size: clamp(1.75rem, 2.25vw, 2.5rem);
+  font-weight: 650;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.renaissance-cover h1:focus,
+.renaissance-lesson h1:focus { outline: 0; }
+.renaissance-cover-copy > p:not(.renaissance-period),
+.renaissance-lesson-header > p:last-child { margin: .6em 0 1.05em; }
+.renaissance-period {
+  margin: 0;
+  color: var(--chapter-accent);
+  font: 600 .875rem/1.4 var(--serif);
+}
+.renaissance-primary {
+  min-height: 44px;
+  padding: .55rem 1.15rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--chapter-accent);
+  color: #fff9ee;
+  font: 600 .95rem/1.3 var(--serif);
+}
+.renaissance-primary:hover { background: #5c2c25; }
+.renaissance-contents { padding-top: 1.4rem; padding-bottom: 1.7rem; }
+.renaissance-contents ol,
+.renaissance-sources ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.renaissance-contents h2,
+.renaissance-lesson h2 {
+  margin: 0 0 .55rem;
+  font-size: clamp(1.2rem, 1.5vw, 1.47rem);
+  line-height: 1.43;
+  font-weight: 650;
+}
+.renaissance-contents li { border-top: 1px solid var(--chapter-rule); }
+.renaissance-contents li:last-child { border-bottom: 1px solid var(--chapter-rule); }
+.renaissance-contents li button {
+  display: flex;
+  align-items: baseline;
+  gap: .9rem;
+  width: 100%;
+  min-height: 54px;
+  padding: .75rem .4rem;
+  border-radius: .6rem;
+  text-align: left;
+}
+.renaissance-contents li button:hover { background: #efe6d4; }
+.renaissance-contents li strong,
+.renaissance-contents li small { display: block; }
+.renaissance-contents li strong { font-size: 1rem; }
+.renaissance-contents li small {
+  color: var(--chapter-muted);
+  font: 400 .875rem/1.55 var(--serif);
+}
+.renaissance-count {
+  min-width: 1.4rem;
+  color: var(--chapter-accent);
+  font: 600 .875rem/1.3 Cinzel, serif;
+}
+.renaissance-lesson { padding-top: 1.4rem; padding-bottom: 1.65rem; }
+.renaissance-question {
+  margin: .75rem 0 .8rem;
+  padding-left: .8rem;
+  border-left: 2px solid #9b5f46;
+  color: var(--chapter-accent);
+  font-size: 1.09em;
+  line-height: 1.52;
+}
+.renaissance-stop {
+  padding: 1.3rem 0;
+  border-top: 1px solid var(--chapter-rule);
+}
+.renaissance-stop p { margin: .55em 0; }
+.renaissance-stop .renaissance-map-note {
+  color: var(--chapter-muted);
+  margin: .5rem 0 .65rem;
+  font: 400 .8125rem/1.5 var(--serif);
+}
+.renaissance-locate {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 40px;
+  max-width: 100%;
+  padding: .42rem .72rem;
+  border: 1px solid #d9c7ac;
+  border-radius: .85rem;
+  background: #f0e8d7;
+  color: #5b3f2c;
+  font: 600 .875rem/1.4 var(--serif);
+  text-align: left;
+}
+.renaissance-locate:hover { background: #eaddc3; }
+.renaissance-locate[aria-pressed="true"] {
+  background: #754337;
+  border-color: #754337;
+  color: #fff9ee;
+}
+.renaissance-sources {
+  margin: .58rem 0 0;
+  color: var(--chapter-muted);
+  font-size: .875rem;
+}
+.renaissance-reader summary {
+  padding: .3rem 0;
+  color: var(--chapter-accent);
+  cursor: pointer;
+  font-family: var(--serif);
+  font-weight: 600;
+}
+.renaissance-sources li {
+  border-top: 1px solid var(--chapter-rule);
+  margin-top: .35rem;
+  padding: .35rem 0;
+}
+.renaissance-sources li span { display: block; font-size: .8125rem; }
+.renaissance-reader a {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.renaissance-evidence,
+.renaissance-exercise {
+  margin-top: .8rem;
+  padding: 1rem clamp(.75rem, 2.4vw, 1.25rem);
+  border: 1px solid var(--chapter-rule);
+  border-radius: 1rem;
+  background: #f1eadb;
+}
+.renaissance-evidence > p:not(.renaissance-period),
+.renaissance-exercise p { margin: .6em 0; }
+.renaissance-evidence h2 { margin-top: .35rem; }
+.renaissance-exercise { background: #f7f2e6; }
+.renaissance-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); align-items: start; gap: .7rem; }
+.renaissance-art {
+  margin: 0;
+  min-width: 0;
+  border: 1px solid #d6c6ad;
+  border-radius: .65rem;
+  overflow: hidden;
+  background: #f9f6ee;
+}
+.renaissance-image-button {
+  display: block;
+  position: relative;
+  width: 100%;
+  padding: 0;
+  text-align: left;
+}
+.renaissance-image-button:focus-visible { outline-offset: -3px; }
+.renaissance-image-button > span {
+  display: grid;
+  position: absolute;
+  right: .6rem;
+  bottom: .6rem;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid #cab89e;
+  border-radius: 50%;
+  background: #faf6e9;
+  color: #603a2c;
+}
+.renaissance-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 430px;
+  object-fit: contain;
+  background: #dfd3bb;
+}
+.renaissance-art figcaption {
+  padding: .55rem .7rem .4rem;
+  color: var(--chapter-muted);
+  font: 400 .8125rem/1.55 var(--serif);
+}
+.renaissance-art figcaption > cite,
+.renaissance-art figcaption > span { display: block; }
+.renaissance-art figcaption > cite { color: var(--chapter-ink); font-style: normal; font-weight: 650; }
+.renaissance-art figcaption p { margin: .25em 0; }
+#renaissance-art-dialog {
+  width: min(1100px, calc(100vw - 24px));
+  padding: .8rem clamp(.7rem, 3vw, 1.6rem) 1rem;
+  background: var(--chapter-paper);
+}
+#renaissance-art-dialog h2 {
+  margin: .4rem 46px .75rem 0;
+  font-size: clamp(1rem, 2.5vw, 1.35rem);
+}
+#renaissance-art-dialog img { max-height: 68dvh; }
+#renaissance-art-dialog summary { margin-top: .3rem; cursor: pointer; }
+#renaissance-art-dialog a { text-decoration: underline; }
+.renaissance-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .6rem;
+  margin-top: 1.1rem;
+}
+.renaissance-pagination button {
+  display: grid;
+  align-content: center;
+  min-height: 44px;
+  padding: .42rem .68rem;
+  border: 1px solid var(--chapter-rule);
+  border-radius: .78rem;
+  color: var(--chapter-accent);
+  text-align: left;
+  font: 600 .875rem/1.4 var(--serif);
+}
+.renaissance-pagination button:hover { background: #f0e6d3; }
+.renaissance-pagination small { color: var(--chapter-muted); font-size: .75rem; }
+.renaissance-map-pin { cursor: pointer; outline: none; }
+.renaissance-map-pin circle { fill: #834338; stroke: #fff5e3; stroke-width: 2px; }
+.renaissance-map-pin .renaissance-pin-ring { fill: #fff5e3ad; stroke: #834338; stroke-width: 1.4px; }
+.renaissance-map-pin:hover .renaissance-pin-ring,
+.renaissance-map-pin:focus-visible .renaissance-pin-ring { stroke-width: 3px; }
+.renaissance-map-pin text {
+  fill: #503125;
+  stroke: #fff8e6;
+  stroke-width: 4px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  font: 600 13px var(--serif);
+}
+#map.labels-hidden .renaissance-map-pin text { display: none; }
+html[lang="en"] :is(.renaissance-cover, .renaissance-lesson) { font-size: 1.25rem; line-height: 1.55; }
+html[lang="en"] :is(.renaissance-cover, .renaissance-lesson) h1 { font-weight: 700; }
+html[lang="en"] .renaissance-lesson h2 { font-size: 1.6rem; }
+html[lang="en"] .renaissance-contents li strong,
+html[lang="en"] .renaissance-entry strong { font-size: 1.15rem; }
+html[lang="en"] .renaissance-contents li small,
+html[lang="en"] .renaissance-art figcaption,
+html[lang="en"] .renaissance-map-note,
+html[lang="en"] .renaissance-sources,
+html[lang="en"] .renaissance-sources li span { font-size: 1rem; }
+
+@media (min-width: 851px) {
+  .atlas-shell.feature-reading { --panel: clamp(400px, 40vw, 600px); }
+}
+@media (max-width: 850px) {
+  .renaissance-launch { left: 16px; top: 62px; }
+  .feature-reading .sidebar { width: min(100%, 38rem); max-width: 100%; }
+  .renaissance-toolbar .renaissance-map-switch { display: inline-flex; }
+  .renaissance-toolbar button { min-height: 44px; }
+  .renaissance-toolbar .renaissance-exit { width: 44px; }
+}
+@media (max-width: 600px) {
+  .feature-reading .sidebar { border-radius: 0; border-left: 0; }
+  .renaissance-gallery { grid-template-columns: 1fr; }
+  .renaissance-art img { max-height: 350px; }
+  .renaissance-locate { min-height: 44px; }
+}

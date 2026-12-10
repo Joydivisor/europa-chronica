@@ -15,7 +15,7 @@ function setup(saved){
   Object.defineProperty(w.HTMLMediaElement.prototype,'paused',{get(){return media.get(this)!==true;}});
   w.HTMLMediaElement.prototype.play=function(){calls.push(this.getAttribute('src'));if(behavior==='reject')return Promise.reject(new Error('Playback blocked'));if(typeof behavior==='function')return behavior(this);media.set(this,true);return Promise.resolve();};
   w.HTMLMediaElement.prototype.pause=function(){media.set(this,false);this.dispatchEvent(new w.Event('pause'));};
-  for(const file of ['assets/d3.min.js','data.js','content.js','assets/opencc-cn2t.js','locales/en-core.js','locales/en-content.js','i18n.js','music-data.js','music.js','app.js'])w.eval(fs.readFileSync(path.join(root,file),'utf8'));
+  for(const file of ['assets/d3.min.js','data.js','content.js','assets/opencc-cn2t.js','locales/en-core.js','locales/en-content.js','i18n.js','music-data.js','music.js','renaissance-data.js','renaissance.js','app.js'])w.eval(fs.readFileSync(path.join(root,file),'utf8'));
   const $=s=>w.document.querySelector(s),$$=s=>[...w.document.querySelectorAll(s)];
   const click=s=>{assert($(s),s);$(s).click();};
   const key=(el,value)=>el.dispatchEvent(new w.KeyboardEvent('keydown',{key:value,bubbles:true,cancelable:true}));

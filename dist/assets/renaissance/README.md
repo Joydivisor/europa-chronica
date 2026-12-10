@@ -1,0 +1,19 @@
+# 文艺复兴特辑图像
+
+本地 WebP 来自馆藏开放图像或带公开再使用记录的原作复制件。每条条目提供馆藏说明和图像权利来源。
+原件或照片的许可沿用该条记录。尺寸、对象编号、下载地址与文件校验值详见 [图像清单](manifest.json)。
+
+| 图像 | 作品与馆藏 | 图像权利与来源 |
+| --- | --- | --- |
+| [理想城市](ideal-city.webp) | Florentine artist, after a design by Giuliano da Sangallo · ca. 1480–1484 · [The Walters Art Museum](https://art.thewalters.org/object/37.677/) | [CC0 1.0](https://art.thewalters.org/object/37.677/) · Acquired by Henry Walters with the Massarenti Collection, 1902 |
+| [彼特拉克的《维吉尔》卷首画](petrarch-virgil.webp) | Simone Martini · ca. 1340 · [Veneranda Biblioteca Ambrosiana](https://www.ambrosiana.it/opere/il-virgilio-ambrosiano-di-francesco-petrarca/) | [Public domain (PD-Art)](https://commons.wikimedia.org/wiki/File:Simone_Martini_-_Frontispice_du_Virgile.jpg) · Image via Wikimedia Commons, from Casu, Franchi and Franci, Les Grands Maîtres de la peinture européenne (2003). |
+| [科西莫长者肖像](cosimo-the-elder.webp) | Jacopo Pontormo · 1519–1520 · [Uffizi Galleries](https://www.uffizi.it/en/artworks/portrait-of-cosimo-the-elder) | [Public domain (PD-Art)](https://commons.wikimedia.org/wiki/File:Pontormo_-_Ritratto_di_Cosimo_il_Vecchio_-_Google_Art_Project.jpg) · Uffizi Galleries via Google Arts & Culture and Wikimedia Commons. |
+| [最后的晚餐](last-supper.webp) | Leonardo da Vinci · ca. 1495–1498 · [Museo del Cenacolo Vinciano, in situ](https://cenacolovinciano.org/en/museum/the-works/the-last-supper-leonardo-da-vinci-1452-1519/) | [Public domain (PD-Art)](https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_The_Last_Supper_high_res.jpg) · Image via Wikimedia Commons, The Last Supper high res. |
+| [春](primavera.webp) | Sandro Botticelli · ca. 1480 · [Uffizi Galleries](https://www.uffizi.it/en/artworks/botticelli-spring) | [Public domain (PD-Art)](https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg) · Uffizi Galleries via Google Arts & Culture and Wikimedia Commons. |
+| [维纳斯的诞生](birth-of-venus.webp) | Sandro Botticelli · ca. 1485 · [Uffizi Galleries](https://www.uffizi.it/en/artworks/birth-of-venus) | [Public domain (PD-Art)](https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project.jpg) · Uffizi Galleries via Google Arts & Culture and Wikimedia Commons. |
+| [启示录四骑士](four-horsemen.webp) | Albrecht Dürer · ca. 1498 · [The Cleveland Museum of Art](https://clevelandart.org/art/1932.313) | [CC0 1.0](https://clevelandart.org/art/1932.313) · Gift of The Print Club of Cleveland |
+| [亚当与夏娃](adam-and-eve.webp) | Albrecht Dürer · 1504 · [The Cleveland Museum of Art](https://clevelandart.org/art/1944.473) | [CC0 1.0](https://clevelandart.org/art/1944.473) · Dudley P. Allen Fund |
+| [鹿特丹的伊拉斯谟](erasmus-portrait.webp) | Hans Holbein the Younger · ca. 1520–1525 · [The Cleveland Museum of Art](https://clevelandart.org/art/1932.314) | [CC0 1.0](https://clevelandart.org/art/1932.314) · Gift of The Print Club of Cleveland |
+| [波尔蒂纳里三联祭坛画](portinari-altarpiece.webp) | Hugo van der Goes · ca. 1473–1478 · [Uffizi Galleries](https://www.uffizi.it/en/online-exhibitions/portinari-triptych) | [Public domain (PD-Art)](https://commons.wikimedia.org/wiki/File:Hugo_van_der_goes_portinari_triptych_framed.jpg) · Web Gallery of Art via Wikimedia Commons. |
+| [波利菲洛之梦](aldine-poliphilo.webp) | Aldus Manutius (publisher) · December 1499 · [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/365313) | [CC0 1.0](https://www.metmuseum.org/art/collection/search/365313) · Gift of J. Pierpont Morgan, 1923 |
+| [下棋](chess-game.webp) | Sofonisba Anguissola · 1555 · [Raczyński Foundation at the National Museum in Poznań](https://mnp.art.pl/sofonisba-anguissola-gra-w-szachy-1555) | [Public domain (PD-Art)](https://commons.wikimedia.org/wiki/File:Sofonisba_Anguissola_-_Portrait_of_the_Artist%27s_Sisters_Playing_Chess_-_WGA00697.jpg) · Web Gallery of Art via Wikimedia Commons. |
